@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=ImSpxrsh&theme=aurora&mode=light" />
-    <img src="https://www.gitskins.com/api/section/hero?username=ImSpxrsh&theme=aurora&mode=dark" width="100%" alt="Animated profile hero for Sparsh Roy" />
+    <img src="" />
   </picture>
 </p>
 
@@ -25,7 +25,6 @@ Geeked Vs Locked In credits claude fable 5.1 for making this read me
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/about?username=ImSpxrsh&theme=aurora&mode=light" />
-    <img src="https://www.gitskins.com/api/section/about?username=ImSpxrsh&theme=aurora&mode=dark" width="100%" alt="About Sparsh Roy" />
   </picture>
 </p>
 
