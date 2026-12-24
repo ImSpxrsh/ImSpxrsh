@@ -8,6 +8,8 @@
 <p align="center">
   <a href="https://www.sparshroy.com"><b>sparshroy.com</b></a>
   &nbsp;·&nbsp;
+  <a href="https://web.mit.edu/sparshr/">mit.edu/sparshr</a>
+  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/roysparsh/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="https://sites.mit.edu/sparsh/publications/">Research</a>
@@ -81,6 +83,8 @@ Most of my work is private while it is in progress. If something here is relevan
   <a href="mailto:mail@sparshroy.com">mail@sparshroy.com</a>
   &nbsp;·&nbsp;
   <a href="mailto:sparshr@mit.edu">sparshr@mit.edu</a>
+  &nbsp;·&nbsp;
+  <a href="https://web.mit.edu/sparshr/">mit.edu/sparshr</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/roysparsh/">LinkedIn</a>
 </p>
